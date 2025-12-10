@@ -3,6 +3,8 @@ import "./PlaceOrder.css";
 import { StoreContext } from "../Context/StoreContext";
 import { useLocation, useNavigate } from "react-router-dom";
 
+//hello
+
 const formatCurrency = (value) =>
   `${Number(value).toLocaleString("en-EG")} EGP`;
 
